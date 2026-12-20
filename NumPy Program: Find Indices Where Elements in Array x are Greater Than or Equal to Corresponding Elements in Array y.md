@@ -13,9 +13,27 @@ To write a Python program using **NumPy** that finds the indices where elements 
 5. **Print Indices**: Print the indices where the condition holds true.
 
 ## 🧾 Program
+```
+import numpy as np
 
-Add code here
+x = np.array([5, 10, 15, 20, 25])
+y = np.array([3, 12, 15, 18, 30])
+
+result = np.where(x >= y)
+
+print("Array x:", x)
+print("Array y:", y)
+print("Indices:", result[0])
+
+```
 
 ## Output
-
+```
+Array x: [ 5 10 15 20 25]
+Array y: [ 3 12 15 18 30]
+Indices: [0 2 3]
+```
 ## Result
+The NumPy program was successfully written to find the indices where elements of array x are greater than or equal to the corresponding elements of array y.
+
+The resulting indices are [0, 2, 3].
